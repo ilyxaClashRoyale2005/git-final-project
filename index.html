@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Генератор персонажей НРИ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚔️ Генератор персонажей для НРИ</h1>
+            <p class="subtitle">Интерактивная веб-версия консольного Python-проекта для настольных ролевых игр</p>
+        </header>
+
+        <main>
+            <button id="generate-btn" class="btn">🎲 Сгенерировать персонажа</button>
+
+            <div id="character-card" class="card hidden">
+                <div class="card-header">
+                    <h2 id="char-name">Имя персонажа</h2>
+                    <div class="badges">
+                        <span id="char-race" class="badge">Раса</span>
+                        <span id="char-class" class="badge badge-accent">Класс</span>
+                    </div>
+                </div>
+
+                <div class="stats-section">
+                    <h3>Характеристики</h3>
+                    <div id="char-stats" class="stats-grid"></div>
+                </div>
+
+                <div class="backstory-section">
+                    <h3>Предыстория</h3>
+                    <p id="char-backstory"></p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Исходный код на Python и JS размещен в репозитории GitHub</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
