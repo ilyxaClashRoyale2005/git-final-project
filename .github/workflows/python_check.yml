@@ -35,4 +35,4 @@ jobs:
 
     - name: Run application test
       run: |
-        python generator_alligator.py
+        python generator_aligator.py
