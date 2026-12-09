@@ -5,3 +5,12 @@ def generate_name():
     last_names = ["Дикий", "Теневой", "Штормовой", "Светлый", "Птица", "Огненный", "Лесной", "Храбрый"]
     return f"{random.choice(first_names)} {random.choice(last_names)}"
 
+def roll_dice(sides=6):
+    return random.randint(1, sides)
+
+def assign_stats():
+    stat_names = ["Сила", "Ловкость", "Интеллект", "Мудрость", "Харизма"]
+    stats = {}
+    for stat in stat_names:
+        stats[stat] = sum(roll_dice(6) for _ in range(3))
+    return stats
