@@ -14,3 +14,12 @@ def assign_stats():
     for stat in stat_names:
         stats[stat] = sum(roll_dice(6) for _ in range(3))
     return stats
+
+def generate_race():
+    races = ["Человек", "Эльф", "Дварф", "Полурослик", "Тифлинг", "Драконорожденный", "Гном", "Полуорк"]
+    return random.choice(races)
+
+
+def generate_class():
+    classes = ["Воин", "Маг", "Плут", "Жрец", "Следопыт", "Паладин", "Бард", "Варвар"]
+    return random.choice(classes)
